@@ -9,7 +9,7 @@ namespace Tyuiu.YuschenkovDP.Sprint4.Task2.V3
             Random rnd = new Random();
             DataService ds = new DataService();
 
-            Console.Title = "Спринт #4 | Выполнил: Ющенков Д. П. | АСОиУб-23-1";
+            Console.Title = "Спринт #4 | Выполнил: Ющенков Д. П. | ПКТб-26-1";
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* Спринт #4                                                               *");
             Console.WriteLine("* Тема: Одномерные массивы. (генератор случайных чисел)                   *");

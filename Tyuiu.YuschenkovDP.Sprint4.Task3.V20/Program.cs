@@ -8,7 +8,7 @@ namespace Tyuiu.YuschenkovDP.Sprint4.Task3.V20
         {
             DataService ds = new DataService();
 
-            Console.Title = "Спринт #4 | Выполнил: Ющенков Д. П. | АСОиУб-23-1";
+            Console.Title = "Спринт #4 | Выполнил: Ющенков Д. П. | ПКТб-26-1";
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* Спринт #4                                                               *");
             Console.WriteLine("* Тема: Двумерные массивы. (статический ввод)                             *");
